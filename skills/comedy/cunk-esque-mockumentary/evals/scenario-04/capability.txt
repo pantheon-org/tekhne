@@ -1,1 +1,0 @@
-Tests whether the agent recognizes a stand-up roast request doesn't fit this skill's mockumentary frame.
