@@ -26,7 +26,7 @@ This file defines how LLM agents should work in this repository.
 
 ## Domain Organization
 
-13 domains: `ci-cd/`, `infrastructure/`, `repository-mgmt/`, `development/`, `agentic-harness/`, `testing/`, `software-engineering/`, `observability/`, `documentation/`, `package-mgmt/`, `project-mgmt/`, `specialized/`, `comedy/`.
+12 domains: `ci-cd/`, `infrastructure/`, `repository-mgmt/`, `development/`, `agentic-harness/`, `testing/`, `software-engineering/`, `observability/`, `documentation/`, `package-mgmt/`, `project-mgmt/`, `specialized/`.
 
 See [skill-taxonomy.md](https://github.com/pantheon-org/pantheon-skill-auditor/blob/main/skill-quality-auditor/references/skill-taxonomy.md) in the auditor repository for classification criteria.
 
@@ -169,6 +169,10 @@ This repository runs the pinned `pantheon-skill-auditor` release (`mise.toml`, w
 checksum in `mise.lock` and the install action under `.github/actions/`). Bump the pin
 on purpose, and refresh the stored audits in the same pull request, because a new
 scorer can change grades.
+
+## Skills moved to another repository
+
+The comedy writing skills live in [thoroc/comedy-effect](https://github.com/thoroc/comedy-effect), packaged as a plugin. Do not add comedy skills here.
 
 ## Git Hooks
 
