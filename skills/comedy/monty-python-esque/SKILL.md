@@ -48,7 +48,6 @@ pushed to absurd extremes, not for retrieving or lightly disguising existing con
    paragraph rather than via a scene cut. Steps 1–9 below describe the dialogue-scene form; treat
    them as guidance for tone and escalation discipline, not as a requirement to introduce
    characters or stage directions.
-
 1. Use an ordinary, recognisable premise: a planning committee, a returns desk, a job interview,
    a bus queue, a parish newsletter.
 2. Apply absurd literal precision: take a phrase or rule in the premise and interpret it with
