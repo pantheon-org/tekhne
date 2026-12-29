@@ -5,8 +5,9 @@
  * Fails when the type list copied into the PR title gate's regex has drifted
  * from .github/commit-types.txt, the canonical list.
  *
- * The gate checks out nothing and so cannot read repository files: the list is copied into its regex instead, and this is what keeps the copy
- * honest. Two lists that must agree is how a version string drifted before.
+ * The gate checks out nothing and so cannot read repository files: the list is
+ * copied into its regex instead, and this is what keeps the copy honest. Two
+ * lists that must agree is how a version string drifted before.
  *
  * Usage: bun scripts/check-commit-types.ts [types-file] [workflow-file]
  * Exit:  0 in step; 1 drift; 2 unreadable or unparseable input.
