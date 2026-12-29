@@ -40,6 +40,15 @@ pushed to absurd extremes, not for retrieving or lightly disguising existing con
 
 ## Workflow
 
+0. **Format check.** If the request is to continue, reply to, or extend an existing single-voice
+   text (a forum post, email, Slack message, comment reply) rather than write a new scene, skip
+   the dialogue/character structure entirely. Apply the same escalating internal logic and
+   deadpan register as a single unbroken paragraph in that voice — matching the source text's
+   tone, jargon, and sentence rhythm — and land the anticlimax or non sequitur within that
+   paragraph rather than via a scene cut. Steps 1–9 below describe the dialogue-scene form; treat
+   them as guidance for tone and escalation discipline, not as a requirement to introduce
+   characters or stage directions.
+
 1. Use an ordinary, recognisable premise: a planning committee, a returns desk, a job interview,
    a bus queue, a parish newsletter.
 2. Apply absurd literal precision: take a phrase or rule in the premise and interpret it with
