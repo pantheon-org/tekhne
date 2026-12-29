@@ -1,9 +1,8 @@
 name: Commit Types
 
 # Keeps the PR title gate honest. conventional-commits.yml carries a copy of
-# the allowed commit types inside its regex, because it runs on
-# pull_request_target and must not read repository files. This runs on an
-# ordinary pull_request, where reading them is safe, and fails if:
+# the allowed commit types inside its regex, because it checks out nothing.
+# This one checks the repository out, and fails if:
 #
 #   - the copy has drifted from .github/commit-types.txt, the canonical list, or
 #   - the regex no longer accepts or rejects the titles in its test table,

@@ -77,8 +77,8 @@ pantheon-skill-auditor validate artifacts {{files}}
         check = "command -v yq >/dev/null 2>&1 && yq eval '.' {{files}} >/dev/null"
     }
     // The PR title gate carries a copy of the allowed commit types inside its
-    // regex, because it runs on pull_request_target and must not read repository
-    // files. This fails when the copy drifts from .github/commit-types.txt. The
+    // regex, because it checks out nothing and cannot read repository files.
+    // This fails when the copy drifts from .github/commit-types.txt. The
     // Commit Types workflow runs the same check on pull requests.
     ["commit-types"] {
         glob = List(".github/commit-types.txt", ".github/workflows/conventional-commits.yml", "scripts/check-commit-types*.ts")

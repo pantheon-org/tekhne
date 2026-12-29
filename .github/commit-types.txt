@@ -3,8 +3,8 @@
 # Two things must agree with this list:
 #
 #   1. The PR title gate, .github/workflows/conventional-commits.yml, which
-#      carries a copy of it inside a regex (it runs on pull_request_target and
-#      so must not read repository files).
+#      carries a copy of it inside a regex (it checks out nothing, so it
+#      cannot read this file).
 #   2. release-please, which decides what produces a changelog entry and a
 #      version bump.
 #
