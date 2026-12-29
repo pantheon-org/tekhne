@@ -6,12 +6,13 @@ name: Conventional Commit Title
 # silently.
 #
 # The allowed types are copied into the regex below from .github/commit-types.txt.
-# The copy is deliberate: this runs on pull_request_target, where the workflow
-# has a privileged token, so it checks out nothing and reads only the event
-# payload. scripts/check-commit-types.ts fails if the copy drifts, and the
-# Commit Types workflow runs that check on pull requests.
-on: # zizmor: ignore[dangerous-triggers] reads only the PR title; checks out and runs no PR code
-  pull_request_target:
+# The copy is deliberate: the job needs no token and no checkout, so it reads
+# only the event payload. It runs on pull_request because GitHub blocks
+# pull_request_target in public repositories by default since 2 December 2026.
+# scripts/check-commit-types.ts fails if the copy drifts, and the Commit Types
+# workflow runs that check on pull requests.
+on:
+  pull_request:
     types: [opened, edited, reopened, synchronize]
 
 permissions: {}
